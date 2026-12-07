@@ -27,6 +27,7 @@ Name=$NAME
 Comment=$NAME running natively through Banana Native, from your own game folder.
 Exec="$DEST/banana.sh" $ID
 X-Asgard-Kill=banana-linux
+X-Asgard-Emulator=banana
 Terminal=false
 Categories=Game;
 EOF
