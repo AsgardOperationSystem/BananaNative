@@ -1,3 +1,5 @@
+> **Archived on 2026-12-19.** This was Asgard OS's fork of Raphix91/BananaNative. Asgard OS moved off GitHub, and this copy no longer gets updates; the original is https://github.com/Raphix91/BananaNative.
+
 <p align="center"><img src="../android/images/logo.svg" alt="Banana Native logo" width="128"></p>
 
 # Banana Native
